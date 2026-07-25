@@ -1,0 +1,24 @@
+import React from 'react'
+import Nav from '../../Nav/Nav'
+import Product from '../../Product/Product'
+// import CartSec from '../../CartSec/CartSec'
+import CartSec2 from '../../CartSec2/CartSec2'
+import FooterSec from '../../footerSec/footerSec'
+import Footer from '../../Footer/Footer'
+
+const Cart = () => {
+  return (
+    <div>
+      <Nav/> 
+      <Product
+      title='Cart'
+      page='Cart'/>
+      {/* <CartSec /> */}
+      <CartSec2/>
+      <FooterSec/>
+      <Footer  marginTop="mt-4" />
+    </div>
+  )
+}
+
+export default Cart
